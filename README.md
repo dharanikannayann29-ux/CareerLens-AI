@@ -8,7 +8,6 @@ CareerLens AI is an intelligent career development platform designed to assist s
 The platform aims to analyze candidate resumes, identify skill gaps, recommend relevant job roles, and provide personalized career development roadmaps to support informed career decisions.
 
 ## Problem Statement
-
 Students and job seekers often face challenges in identifying suitable career paths, understanding industry skill requirements, and evaluating their job readiness. The absence of personalized career guidance and structured skill gap analysis can make career planning and placement preparation difficult.
 
 CareerLens AI aims to address these challenges through an integrated career intelligence platform.
